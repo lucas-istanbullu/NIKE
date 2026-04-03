@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto:wght@300;400;700&display=swap');
+@import url("components/container.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+@import url("components/avatar.css");
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+h1, h2 {
+  font-family: 'Oswald', sans-serif; /* Police très proche du style Nike */
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.text-center { text-align: center; }
+.spacer { padding: 80px 0; }
+.spacer-lg { padding: 120px 0; background-color: #f6f6f6; }
+.section-title { margin-bottom: 40px; font-size: 32px; border-left: 8px solid #000; padding-left: 15px; } 
+
+

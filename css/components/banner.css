@@ -1,0 +1,14 @@
+.banner {
+  height: 90vh;
+  background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), url('../../images/stade.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.banner h1 { font-size: 100px; line-height: 1; margin-bottom: 10px; letter-spacing: -2px; }
+.banner h2 { font-size: 24px; font-weight: 300; opacity: 0.9; margin-bottom: 40px; }
